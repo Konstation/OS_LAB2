@@ -29,6 +29,7 @@ int main(void) {
 	}
 
 	pid_t pid = fork();
+	sleep(10);
 
 	if (pid == -1) {
 		perror("fork");

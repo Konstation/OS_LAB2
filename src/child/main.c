@@ -1,9 +1,10 @@
 #include <stdio.h>
 #include <stdlib.h>
+#include <unistd.h>
 
 
 int main(void) {
-
+	sleep(10);
 	char cin[1024];
 	while (fgets(cin, sizeof(cin), stdin)) {
 		char* p = cin;
